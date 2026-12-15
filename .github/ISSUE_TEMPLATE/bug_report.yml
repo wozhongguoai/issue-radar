@@ -1,0 +1,42 @@
+name: Bug report
+description: Something behaves differently from what the README says
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Before filing: run with `--print-queries` and paste the query. Most "wrong results" are
+        GitHub search semantics or a cached response — `issue-radar cache --clear` rules out the latter.
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened
+      description: The command you ran and what came back.
+      render: shell
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: What you expected
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: Version
+      description: Output of `issue-radar --version`
+    validations:
+      required: true
+  - type: input
+    id: env
+    attributes:
+      label: OS and Python
+      placeholder: Windows 11 / Python 3.12.10
+    validations:
+      required: true
+  - type: textarea
+    id: extra
+    attributes:
+      label: Anything else
+      description: Screenshots, cache state, whether a token was set. Never paste your token.

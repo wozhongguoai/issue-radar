@@ -1,0 +1,26 @@
+name: Feature request
+description: A new filter, score input, or output format
+labels: ["enhancement"]
+body:
+  - type: textarea
+    id: problem
+    attributes:
+      label: The problem you hit
+      description: Describe the moment the tool let you down, not the solution you imagined.
+    validations:
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: What you would like
+  - type: dropdown
+    id: area
+    attributes:
+      label: Area
+      options:
+        - Scoring (repo / issue)
+        - Discovery queries
+        - Plan generation
+        - Rendering / output
+        - Cache / API quota
+        - Other

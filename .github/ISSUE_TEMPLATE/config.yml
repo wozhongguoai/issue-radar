@@ -1,0 +1,5 @@
+blank_issues_enabled: true
+contact_links:
+  - name: Questions and ideas
+    url: https://github.com/wozhongguoai/issue-radar/discussions
+    about: For "does this work for my case" questions, use Discussions instead of an issue.
